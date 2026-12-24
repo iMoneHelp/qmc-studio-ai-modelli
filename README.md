@@ -33,7 +33,7 @@ il rischio residuo sui dati di addestramento è annotato nella documentazione de
 
 | File | Origine e licenza | Peso | Parti |
 |---|---|---|---|
-| `ridisegno/unet_q8.p00…p17` | UNet di DreamShaper 8 (Lykon, CreativeML OpenRAIL-M) con LCM-LoRA SD 1.5 (latent-consistency, openrail++) fusa, int8 | 822 MB | 18 da 48 MB |
+| `ridisegno/unet_q8_0…3.pNN` | UNet di DreamShaper 8 (Lykon, CreativeML OpenRAIL-M) con LCM-LoRA SD 1.5 (latent-consistency, openrail++) fusa, int8, divisa in 4 pezzi da eseguire uno dopo l'altro (memoria dell'iPhone) | 822 MB | parti da 48 MB |
 
 Le licenze OpenRAIL permettono l'uso anche commerciale con le restrizioni d'uso della licenza (che si trasmettono a chi
 ridistribuisce i pesi): testo in https://huggingface.co/spaces/CompVis/stable-diffusion-license.
