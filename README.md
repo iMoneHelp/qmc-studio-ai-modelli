@@ -28,3 +28,12 @@ I modelli di terze parti sono ridistribuiti nei termini delle loro licenze (MIT 
 originali); alcuni sono convertiti in ONNX o ridotti a 8/16 bit. Nota: GFPGAN e BiSeNet sono stati addestrati da
 terzi su raccolte di volti con licenza non commerciale (FFHQ, CelebAMask-HQ): il codice e i pesi sono MIT/Apache,
 il rischio residuo sui dati di addestramento è annotato nella documentazione del progetto.
+
+## Prova del ridisegno (opzione B, 24/12/2026 — solo misura, non ancora usato dall'app)
+
+| File | Origine e licenza | Peso | Parti |
+|---|---|---|---|
+| `ridisegno/unet_q8.p00…p17` | UNet di DreamShaper 8 (Lykon, CreativeML OpenRAIL-M) con LCM-LoRA SD 1.5 (latent-consistency, openrail++) fusa, int8 | 822 MB | 18 da 48 MB |
+
+Le licenze OpenRAIL permettono l'uso anche commerciale con le restrizioni d'uso della licenza (che si trasmettono a chi
+ridistribuisce i pesi): testo in https://huggingface.co/spaces/CompVis/stable-diffusion-license.
